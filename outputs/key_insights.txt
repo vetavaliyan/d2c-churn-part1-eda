@@ -1,0 +1,8 @@
+KEY INSIGHTS FROM EDA
+==================================================
+Overall churn rate: 47.0% (1127 of 2400 customers)
+Highest churn by loyalty tier: Silver
+Highest churn by channel: Google Search
+Top 3 features correlated with churn: ['frequency_180d', 'monetary_180d', 'category_diversity_180d']
+Churned ticket rate: 0.2 vs stayed: 0.3
+Churned return rate: 7.6% vs stayed: 4.8%
